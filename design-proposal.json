@@ -1,0 +1,13 @@
+{
+  "site": "sankalpayogaubud",
+  "industry": "yoga-studio",
+  "style": { "primary": "#96 Japandi Design", "supporting": ["#46 Tactile / Textural UI"], "layout": ["#61 Magazine Grid Layout", "#64 Full-Bleed Image Design"], "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Marcellus"],
+  "palette": ["#A46E63", "#2E2320", "#F7F2EC", "#EFE6DC"],
+  "hero": "full-bleed crossfading slideshow of the real Sayan timber shala, kinetic word-rise heading bottom-left, no counters",
+  "sections": ["full-bleed shala slideshow hero", "timetable board + two class image cards", "12-col magazine grid: portrait + landscape shala photos with pillar list", "dark cocoa package index switcher with crossfading cover", "two opposing image marquee rows with lightbox", "tall singing-bowl photo + accordion", "feature + stacked journal cards", "contact details + live map, compact sand footer"],
+  "motifs": ["paper-grain texture on ivory", "terracotta hairline rules taken from the logo stroke"],
+  "components": ["HeroSlides", "Timetable", "PackageIndex", "GalleryMarquee", "Lightbox", "FaqAccordion", "FooterHeight"],
+  "header": "sticky ivory bar, logo left, menu + WhatsApp booking button right",
+  "footer": "compact sand footer: logo, menu links, contact, copyright"
+}
